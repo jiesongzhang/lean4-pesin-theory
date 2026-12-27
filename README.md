@@ -113,6 +113,27 @@ import Pesin
 The audit covers every source module, including private declarations.
 It allows only `propext`, `Classical.choice` and `Quot.sound`.
 
+## Optional Ledrappier–Young integration
+
+[Atlas.graph_contDiff](integration/LedrappierYoung.lean) applies the theorem
+to the same jointly measurable family of graphs constructed by
+`MovingChart.Atlas.graph` in the Ledrappier–Young repository. Each graph
+still lifts to actual points tracking the backward orbit. The new result
+gives C¹ regularity in the horizontal parameter under the local chart
+smoothness assumption and tangency when the derivatives at the centers
+preserve the horizontal spaces.
+
+To check the integration, build both repositories first. Use the
+[LY revision tested here](https://github.com/jiesongzhang/lean4-ledrappier-young/tree/72619252da451a6f45ab6812d570405f1316c4f1)
+and run the following command from this repository.
+
+```sh
+bash integration/check.sh /path/to/lean4-ledrappier-young
+```
+
+The optional test stays outside the default Lake target and its CI audit.
+The library itself depends only on mathlib.
+
 ## Scope and provenance
 
 The theorem takes a sequence of charts satisfying explicit estimates as
