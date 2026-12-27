@@ -1,0 +1,13 @@
+Pesin theory in Lean 4
+
+This project includes modified code from the Apache-2.0 project
+https://github.com/jiesongzhang/lean4-ledrappier-young
+at commit 72619252da451a6f45ab6812d570405f1316c4f1.
+
+The files SequencePicard, CrossOrbit, WeightedUpdate, WeightedOrbit and
+GraphLipschitz were adapted from the corresponding LedrappierYoung
+modules. Changes include a separate namespace, explicit module exports,
+mathlib-only imports and local definitions of the exponential weights.
+DerivativeCriterion adapts the two-block estimates from SplitDerivative.
+Parabola adapts ParabolicGraph and adds a derivative computation.
+The axiom test adapts test/Axioms.lean to the Pesin modules.
